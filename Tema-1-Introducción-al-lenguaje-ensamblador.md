@@ -81,7 +81,34 @@
 
 <p>Hay diferentes tipos de interrupciones: </p>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li><b>Interrupciones de Hardware</b>: Son generadas por dispositivos externos a la CPU, como por ejemplo un teclado, un mouse, etc.</li>
+<li><b>Interrupciones de Software</b>: Son generadas por el propio software, como una excepción, una llamada a sistema, una interrupción programada, etc.</li>
+<li><b>Interrupciones de nivel alto</b>: Son aquellas con alta prioridad y se manejan de forma inmediata por la CPU.</li>
+<li><b>Interrupciones de nivel bajo</b>:  Son aquellas con baja prioridad y se manejan en el orden en que se reciben.</li>
+<li><b>Interrupciones de servicio</b>: Son aquellas que proporcionan un servicio específico a la CPU, como la gestión del reloj o la entrada/salida de datos.</li>
+<li><b>Interrupciones de tiempo</b>: Son generadas por un timer interno a la CPU para indicar que ha transcurrido un tiempo específico.</li>
 </ul>
+
+# 1.5 Llamadas a servicios del sistema
+<p>Una llamada al sistema es un método o función que puede invocar un proceso para solicitar un cierto servicio al sistema operativo. Algunos recursos del sistema requieren la ejecución de código en modo privilegiado, el sistema operativo ofrece un conjunto de métodos o funciones que el programa puede emplear para acceder a dichos recursos.</p>
+<img src="https://2.bp.blogspot.com/-Z4eQtSzmI3Q/WMsIbEvsJkI/AAAAAAAAAew/cufWumAApYM0wwv1rQQPIF02vqTcpnJtACLcB/s1600/tipos%2Bde%2Bllamadas.jpg">
+
+# 1.6 Modos de direccionamiento
+<p>Los modos de direccionamiento son los diferentes métodos que se utilizan para especificar la ubicación de un dato o dirección en la memoria. Existen algunos tipos de direccionamiento: </p>
+<ul>
+<li><b>Direccionamiento Inmediato</b>: Aquí el valor que se utiliza como operando esta directamente incluido en la instrucción. Es muy útil cuando se necesita un valor constante para realizar alguna operación. </li>
+<li><b>Direccionamiento Absoluto</b>: Este modo utiliza una dirección fija en la memoria para acceder a un dato.</li>
+<li><b>Direccionamiento Indirecto</b>: Permite acceder a un dato a través de una dirección que se encuentra en otra ubicación en la memoria.</li>
+<li><b>Direccionamiento Relativo</b>: Utiliza una dirección relativa a la posición actual del programa para acceder a un dato en la memoria.</li>
+<li><b>Direccionamiento de desplazamiento</b>: Utiliza una dirección base y un desplazamiento o offset para calcular la dirección final de una operación.</li>
+<li><b>Direccionamiento por indexación</b>: : Este modo permite acceder a una dirección en la memoria a través de una dirección que se encuentra en un registro específico y un desplazamiento adicional que es especificado por un índice. </li>
+</ul>
+
+# 1.7 Proceso de ensamblado y ligado
+<p>El proceso de ensamblado y ligado consiste en dos etapas en la creación de un programa ejecutable a partir del código fuente escrito en un lenguaje como ensamblador. Existen tres tipos de ensamblador: De bajo nivel, de nivel medio y de alto nivel.</p>
+
+<p>En el ensamblado tenemos un código ASCII que se convierte a código objeto y como es un archivo binario, debemos usar un ligado para hacer nuestro programa ejecutable.</p>
+
+<p>En el ligado, el código objeto se combina con otros archivos objeto y bibliotecas para crear un programa ejecutable completo. </p>
+
+<img src="https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/img6.jpg?w=376&h=282">
