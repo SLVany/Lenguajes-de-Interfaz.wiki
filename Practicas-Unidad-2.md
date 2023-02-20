@@ -1,0 +1,66 @@
+# Practica 1 Unidad 2
+
+# Practica 2 Unidad 2
+## RESUMEN
+<p>En esta práctica se vio la manera de instalar la paquetería de ensamblador para ser usada en el sistema operativo Linux. Para probar que sí funcionó creamos un hola mundo en el lenguaje ensamblador.</p>
+
+## OBJETIVO
+<p>Instalar lo necesario para poder realizar las prácticas requeridas en un futuro para esta materia.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de instalar la paquetería. Para ello entramos como usuario root con sudo su. Ya que eso esté listo escribimos <code>apt install nasm</code>. NASM es un ensamblador de plataformas, es decir un programa que convierte el código fuente en lenguaje ensamblador en código objeto.</p>
+
+![1](https://user-images.githubusercontent.com/111895405/218649849-77aaa79e-425d-40ed-80b1-df3d001749c9.png)
+
+
+<p>El segundo paso es crear un archivo asm con el siguiente código, en mi caso lo genere en la ruta que aparece en la imagen. No es necesario escribir del ; hacia adelante ya que estos son comentarios.</p>
+
+![Captura de pantalla (73)](https://user-images.githubusercontent.com/111895405/220153310-d93a49c1-bf3a-4b6d-8454-4fd181f82775.png)
+<p>Para explicar un poco más el código anterior tenemos lo siguiente:</p>
+<ul>
+<li>mov: Es una abreviatura para “move” y sirve para mover un valor.</li>
+<li>eax: Almacena valores numéricos, estos números generan salidas.</li>
+<li>ebx: Es parecido a “eax” con diferencia en que este almacena el valor en el registro “ecx”.</li>
+<li>edx: Después de mover un valor a un registro, “edx” se usa para indicar la longitud de los datos que se quieren escribir o leer.</li>
+<li>int: Indica al procesador que se quiere realizar una interrupción del sistema.</li>
+<li>0x80: Es un numero hexadecimal que indica que se quiere realizar una llamada al sistema.</li>
+<li>xor: Este se ocupa para establecer un registro en cero de manera rápida y eficiente. En este caso podemos decir que “xor” cambio el valor de “ebx” a cero.</li>
+</ul>
+
+<p>Ya que el archivo este creado, volvemos a la terminal y nos dirigimos a la ruta donde esta nuestro archivo asm.</p>
+
+![3](https://user-images.githubusercontent.com/111895405/218649986-f0d913c1-553c-4c47-8890-9afb86577dcb.png)
+
+<p>Una vez que estamos dentro de la ruta ahora si podemos seguir a ingresar el primer código que es <code>nasm -f elf64 hola.asm</code> y damos enter. La instrucción “-f” especifica el formato del archivo objeto que se generara. El “elf64” solo dice que el formato será un archivo para sistemas de 64 bits. Después de este código solo le asignamos el nombre que le pondremos a nuestro código fuente en lenguaje ensamblador.</p>
+
+<p>Luego escribimos <code>ld -o hola hola.o</code> y damos enter una vez más. Cuando escribimos “ld”, estamos utilizando un enlazador que enlaza objetos y bibliotecas para crear un archivo ejecutable. Con esta línea por ejemplo, tenemos que “ld” enlazara el archivo objeto “hola.o” y creara un archivo ejecutable llamado hola. Este nombre se da con la opción “-o”.</p>
+
+![4](https://user-images.githubusercontent.com/111895405/218650011-5712f86d-86d3-489c-a764-efeaae0fc4af.png)
+
+<p>Ya lo último que queda por hacer es escribir <code>./hola</code> para que nos ejecute nuestro archivo llamado "<b>hola</b>" que nos creó.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/218650061-a069b7b6-6803-4953-bf6b-16497170cc6a.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver nuestro “Hola Mundo!” creado en ensamblador. </p>
+
+![6](https://user-images.githubusercontent.com/111895405/218650084-16cf73a6-641e-4ba9-a8c5-3bd19d3a22de.png)
+
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Algunas trabas que su puedan llegar a presentar podrían estar relacionadas con algunos comandos en Linux, por suerte existen varios sitios en internet que explican más a detalle que es y cómo se utilizan cada uno de estos.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que el programador puede tener más control de todo.</p>
+
+## REFERENCIAS
+<p>Hola Mundo en ensamblador x86 para GNU/Linux. (2015, 31 agosto). El Pistolero Solitario. https://elpistolerosolitario.wordpress.com/2015/08/31/hola-mundo-en-ensamblador-x86-para-gnulinux/</p>
+<p>¿Qué significa “int 0x80” en el código ensamblador? (2021, 9 abril). ajaxhispano.com. https://ajaxhispano.com/ask/que-significa-int-0x80-en-el-codigo-ensamblador-27074/</p>
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+## DOCUMENTO DE LA PRACTICA 2 CON CAPTURAS DEL PROCESO
+[Drive PDF Practica 2 Unidad 2](https://drive.google.com/file/d/1CySncZO2uksX_Bte293lI1EIGMQqLd_h/view?usp=sharing)
