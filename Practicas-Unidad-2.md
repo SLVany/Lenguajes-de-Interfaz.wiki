@@ -1,5 +1,5 @@
 # Practica 1 Unidad 2
-Para esta practica se tuvo que hacer un medio sumador en Minecraft. A continuación esta un link que dirige a un video donde se explica el funcionamiento del circuito.
+<p>Para esta practica se tuvo que hacer un medio sumador en Minecraft. A continuación esta un link que dirige a un video donde se explica el funcionamiento del circuito.</p>
 [Medio Sumador en Minecraft](https://youtu.be/H_QdUTNQinA)
 
 # Practica 2 Unidad 2
