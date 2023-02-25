@@ -100,7 +100,7 @@
 ![Captura de pantalla (87)](https://user-images.githubusercontent.com/111895405/221332113-8dc1087b-c6ff-490b-8b3e-ab7d3c6c02c1.png)
 
 ## RESULTADOS
-<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos sumar en ensamblador. </p>
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos sumar en ensamblador. En este caso se sumo 4+1 y si dio 5.</p>
 
 ![Captura de pantalla (87)](https://user-images.githubusercontent.com/111895405/221332113-8dc1087b-c6ff-490b-8b3e-ab7d3c6c02c1.png)
 
