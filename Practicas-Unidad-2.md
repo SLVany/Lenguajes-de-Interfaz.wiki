@@ -219,12 +219,11 @@
 ## METODOLOGIA
 <p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
 
-![Captura de pantalla (102)](https://user-images.githubusercontent.com/111895405/221334334-56e7d0a7-b27c-4edc-a07d-aa33fb796633.png)
-
+![Captura de pantalla (97)](https://user-images.githubusercontent.com/111895405/221334118-b8b0a538-1df1-493b-895e-c375ebfa51b9.png)
 
 <p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
 
-![Captura de pantalla (97)](https://user-images.githubusercontent.com/111895405/221334118-b8b0a538-1df1-493b-895e-c375ebfa51b9.png)
+![Captura de pantalla (102)](https://user-images.githubusercontent.com/111895405/221334334-56e7d0a7-b27c-4edc-a07d-aa33fb796633.png)
 
 <p>Lo siguiente es escribir el siguiente comando.</p>
 
