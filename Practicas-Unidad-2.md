@@ -205,3 +205,49 @@
 ## REFERENCIAS
 <p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
 <p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 6 Unidad 2
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que divida 2 números en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que divida 2 números.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![Captura de pantalla (97)](https://user-images.githubusercontent.com/111895405/221334118-b8b0a538-1df1-493b-895e-c375ebfa51b9.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![Captura de pantalla (99) - copia](https://user-images.githubusercontent.com/111895405/221334141-c4caf1e5-0cc2-400f-9d9c-eb2f0682cf26.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![Captura de pantalla (100)](https://user-images.githubusercontent.com/111895405/221334185-cde283e6-8b78-4da7-8528-3cd568d75b16.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![Captura de pantalla (96) - copia](https://user-images.githubusercontent.com/111895405/221333798-a6537119-fc22-4c3d-ac1b-b8b28210b0aa.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![Captura de pantalla (101)](https://user-images.githubusercontent.com/111895405/221334235-cf4e1d74-be61-4a3f-9b31-ab4f7c95b2af.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos multiplicar en ensamblador. En este caso se multiplico 3*2 y si dio 6 como resultado.</p>
+
+![Captura de pantalla (96)](https://user-images.githubusercontent.com/111895405/221333829-331e9ac7-2c74-44d6-aa8c-4852e56e5ea8.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden hacer multiplicaciones en ensamblador.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
