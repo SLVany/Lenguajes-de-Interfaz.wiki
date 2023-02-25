@@ -1,7 +1,7 @@
 # Practica 1 Unidad 2
 <p>Para esta practica se tuvo que hacer un medio sumador en Minecraft. A continuación esta un link que dirige a un video donde se explica el funcionamiento del circuito.</p>
 
-[Medio Sumador en Minecraft](https://youtu.be/H_QdUTNQinA)
+[Medio Sumador en Minecraft](https://youtu.be/ryA1UorTevM)
 
 # Practica 2 Unidad 2
 ## RESUMEN
@@ -67,3 +67,50 @@
 
 ## DOCUMENTO DE LA PRACTICA 2 CON CAPTURAS DEL PROCESO
 [Drive PDF Practica 2 Unidad 2](https://drive.google.com/file/d/1CySncZO2uksX_Bte293lI1EIGMQqLd_h/view?usp=sharing)
+
+# Practica 3 Unidad 2
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un codigo que sumara 2 numeros en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un codigo que sume 2 numeros.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente codigo en un archivo .asm</p>
+
+![Captura de pantalla (83)](https://user-images.githubusercontent.com/111895405/221331777-455e148e-fbdf-4488-a2b6-f4c89366e91e.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![Captura de pantalla (84)](https://user-images.githubusercontent.com/111895405/221331931-ca758cc3-4fe5-4df9-b792-bde9dc6f6bd2.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![Captura de pantalla (85)](https://user-images.githubusercontent.com/111895405/221332022-b4350aaa-d51d-4765-a3cd-4ec0f2d9cc53.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![Captura de pantalla (86)](https://user-images.githubusercontent.com/111895405/221332073-c401451e-e475-4322-929d-3846866611c4.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![Captura de pantalla (87)](https://user-images.githubusercontent.com/111895405/221332113-8dc1087b-c6ff-490b-8b3e-ab7d3c6c02c1.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos sumar en ensamblador. </p>
+
+![Captura de pantalla (87)](https://user-images.githubusercontent.com/111895405/221332113-8dc1087b-c6ff-490b-8b3e-ab7d3c6c02c1.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado..</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden hacer sumas en ensamblador.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
