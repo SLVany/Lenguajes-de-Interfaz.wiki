@@ -2,18 +2,57 @@
 
 ![download](https://user-images.githubusercontent.com/111895405/221335338-d43c9660-7185-45d3-a607-74164ccd1a20.jpg)
 
-<p></p>
+<p>Un ensamblador es un programa que traduce el código fuente escrito en lenguaje ensamblador a código objeto (también conocido como código binario o de máquina) que la computadora puede ejecutar. El ensamblador es un lenguaje de bajo nivel que se utiliza para programar a nivel de hardware y es muy útil para trabajar directamente con la memoria, los registros y las instrucciones de la CPU.</p>
+
+<p>El ligador es un programa que se utiliza para combinar varios módulos del código objeto y producir un archivo ejecutable que se puede cargar y ejecutar en un sistema informático.</p>
+
+<p>El ensamblador y ligador que se usan dependen del sistema operativo y arquitectura de la CPU en que se desarrolla el programa. Es importante elegir herramientas de desarrollo adecuadas para el trabajo que se este realizando.</p>
 
 # 2.2 Ciclos numéricos
-<p></p>
+
+![images](https://user-images.githubusercontent.com/111895405/221336839-32acf5f1-a8a5-4fc1-9cf3-280f86aea1ef.jpg)
+
+<p>Los ciclos numéricos son un tipo de bucle que sirven para repetir una serie de instrucciones un numero determinado de veces. Llegan a ser útiles para procesar matrices y otros conjuntos de datos numéricos.</p>
+
+<p>Existen varias instrucciones en ensamblador como por ejemplo:</p>
+
+<ul>
+<li><b>jmp</b>: Salta a una dirección de memoria especifica lo cual permite controlar el flujo del programa.</li>
+<li><b>cmp</b>: Compara 2 valores y establece la bandera correspondiente según el resultado de la comparación.</li>
+<li><b>loop</b>: Repite un bloque de instrucciones un numero determinado de veces.</li>
+</ul>
 
 # 2.3 Captura básica de cadenas
-<p></p>
+<p>La captura de cadenas es un proceso importante en la programación, ya que permite al programa interactuar con el usuario y procesar datos de entrada.</p>
+
+<p>En ensamblador, la captura básica de cadenas se puede realizar utilizando la función de interrupción 21h del BIOS. Esta función proporciona una amplia variedad de servicios de entrada y salida, incluyendo la lectura de cadenas de caracteres desde el teclado.</p>
+
+<p>Para capturar una cadena de caracteres en ensamblador, el programa primero debe reservar un búfer de memoria donde se almacenará la cadena capturada. El tamaño de este búfer debe ser lo suficientemente grande como para contener la cadena más larga que se espera capturar.</p>
+
+<p>Una vez que se ha reservado el búfer de memoria, el programa puede utilizar la función de interrupción 21h del BIOS para leer una cadena de caracteres desde el teclado y almacenarla en el búfer. La función de interrupción 21h proporciona una variedad de opciones de entrada y salida, incluyendo la opción de leer una cadena de caracteres del teclado y almacenarla en un búfer de memoria.</p>
+
+<p>El lenguaje ensamblador cuenta con instrucciones que por su naturaleza sirven para el manejo de cadenas, estas son:</p>
+
+<ul>
+<li><b>movb</b>: Mueve un byte desde una localidad de memoria hasta otra.</li>
+<li><b>movsw</b>: Mueve una palabra desde una localidad de memoria hasta otra.</li>
+<li><b>lodsb</b>: Carga en la parte baja del registro acumulador (AL) el valor de la localidad de memoria determinada por DS:SI.</li>
+<li><b>lodsw</b>: Carga en el registro acumulador (AX) el valor de la localidad de memoria determinada por DS:SI.</li>
+</ul>
 
 # 2.4 Comparación y prueba
-<p></p>
+<p>La comparación y prueba son operaciones importantes en la programación que se utilizan para comparar valores y tomar decisiones en función de los resultados.</p>
+
+<p>En ensamblador, la comparación y prueba se realizan utilizando las instrucciones de comparación y prueba, respectivamente. Las instrucciones de comparación se utilizan para comparar dos valores y establecer las banderas del procesador en función del resultado, mientras que las instrucciones de prueba se utilizan para realizar una prueba lógica entre un valor y un conjunto de bits especificado.</p>
+
+<p>La comparación y prueba son instrucciones especiales con las que cuenta el microprocesador, estas son CMP y TEST respectivamente.</p>
+<ul>
+<li><b>Comparación(CMP)<b/>: Esta instrucción compara los dos valores que se le den como parámetros y modifica las banderas de signo (SF), de cero (ZF) y de acarreo (CF) según sea necesario.</li>
+<li><b>Prueba(TEST)<b/>: Verifica que los valores que se le introduzcan como parámetros sean iguales relizando la operación lógica AND, no almacena ningún resultado pero modifica banderas según sea necesario.</li>
+</ul>
 
 # 2.5 Saltos
 <p></p>
-
-# 2.6 Ciclos condicionales
+<p></p>
+<p></p>
+<p></p>
