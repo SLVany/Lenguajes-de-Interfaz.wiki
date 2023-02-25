@@ -238,15 +238,15 @@
 ![Captura de pantalla (101)](https://user-images.githubusercontent.com/111895405/221334235-cf4e1d74-be61-4a3f-9b31-ab4f7c95b2af.png)
 
 ## RESULTADOS
-<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos multiplicar en ensamblador. En este caso se multiplico 3*2 y si dio 6 como resultado.</p>
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos multiplicar en ensamblador. En este caso se dividió 8/2 y si dio 4 como resultado.</p>
 
-![Captura de pantalla (96)](https://user-images.githubusercontent.com/111895405/221333829-331e9ac7-2c74-44d6-aa8c-4852e56e5ea8.png)
+![Captura de pantalla (101)](https://user-images.githubusercontent.com/111895405/221334235-cf4e1d74-be61-4a3f-9b31-ab4f7c95b2af.png)
 
 ## ANALISIS
 <p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
 
 ## CONCLUSIONES
-<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden hacer multiplicaciones en ensamblador.</p>
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden hacer divisiones en ensamblador.</p>
 
 ## REFERENCIAS
 <p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
