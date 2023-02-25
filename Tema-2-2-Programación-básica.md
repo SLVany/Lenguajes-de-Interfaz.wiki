@@ -52,7 +52,11 @@
 </ul>
 
 # 2.5 Saltos
-<p></p>
-<p></p>
-<p></p>
-<p></p>
+<p>Los saltos son instrucciones que permiten al programador cambiar el orden de ejecución del programa según sea necesario, dentro de ensamblador existen dos tipos de salto principales: condicionales e incondicionales.</p>
+
+<p>Existen 2 tipos de saltos.</p>
+<p>Los saltos condicionales se utilizan para realizar una comprobación y, si se cumple, saltar a una etiqueta específica en el programa. Por ejemplo, la instrucción "je" se utiliza para saltar a una etiqueta si la bandera de cero (ZF) está establecida, mientras que la instrucción "jne" se utiliza para saltar a una etiqueta si la bandera de cero (ZF) no está establecida. Otras instrucciones de salto condicional comunes incluyen "jg" (saltar si mayor), "jl" (saltar si menor), "jge" (saltar si mayor o igual), "jle" (saltar si menor o igual), "jo" (saltar si se produce desbordamiento), y "jno" (saltar si no se produce desbordamiento).</p>
+
+<p>Las instrucciones de salto incondicional, por otro lado, simplemente saltan a una etiqueta específica en el programa sin realizar ninguna comprobación. La instrucción "jmp" se utiliza para saltar a una etiqueta específica en el programa, sin importar el estado de las banderas del procesador. La instrucción "call" se utiliza para saltar a una subrutina, guardando la dirección de retorno en la pila, mientras que la instrucción "ret" se utiliza para volver de una subrutina, obteniendo la dirección de retorno de la pila.</p>
+
+<p>Es importante tener en cuenta que los saltos en ensamblador pueden tener un impacto significativo en el rendimiento del programa. Los saltos incondicionales, en particular, pueden causar problemas de rendimiento y dificultar la lectura y mantenimiento del código. Es por eso que se recomienda evitar los saltos incondicionales siempre que sea posible y utilizar una estructura de control más natural y fácil de seguir.</p>
