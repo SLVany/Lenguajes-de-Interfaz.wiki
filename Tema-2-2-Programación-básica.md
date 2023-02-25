@@ -57,6 +57,7 @@
 <p>Existen 2 tipos de saltos.</p>
 <p>Los saltos condicionales se utilizan para realizar una comprobación y, si se cumple, saltar a una etiqueta específica en el programa. Por ejemplo, la instrucción "je" se utiliza para saltar a una etiqueta si la bandera de cero (ZF) está establecida, mientras que la instrucción "jne" se utiliza para saltar a una etiqueta si la bandera de cero (ZF) no está establecida. Otras instrucciones de salto condicional comunes incluyen "jg" (saltar si mayor), "jl" (saltar si menor), "jge" (saltar si mayor o igual), "jle" (saltar si menor o igual), "jo" (saltar si se produce desbordamiento), y "jno" (saltar si no se produce desbordamiento).</p>
 
+<p>Algunos saltos condicionales son: </p>
 <ul>
 <li><b>JA<b/>: Salta cuando el valor es superior, su condición es equivalente al salto JNBE (Jump if Not Below or Equal).</li>
 <li><b>JAE<b/>: Salta cuando el valor es superior o igual, su condición es equivalente al salto JNB (Jump if Not Below).</li>
