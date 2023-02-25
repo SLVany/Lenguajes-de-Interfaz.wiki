@@ -219,19 +219,20 @@
 ## METODOLOGIA
 <p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
 
-![Captura de pantalla (97)](https://user-images.githubusercontent.com/111895405/221334118-b8b0a538-1df1-493b-895e-c375ebfa51b9.png)
+![Captura de pantalla (102)](https://user-images.githubusercontent.com/111895405/221334334-56e7d0a7-b27c-4edc-a07d-aa33fb796633.png)
+
 
 <p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
 
-![Captura de pantalla (99) - copia](https://user-images.githubusercontent.com/111895405/221334141-c4caf1e5-0cc2-400f-9d9c-eb2f0682cf26.png)
+![Captura de pantalla (97)](https://user-images.githubusercontent.com/111895405/221334118-b8b0a538-1df1-493b-895e-c375ebfa51b9.png)
 
 <p>Lo siguiente es escribir el siguiente comando.</p>
 
-![Captura de pantalla (100)](https://user-images.githubusercontent.com/111895405/221334185-cde283e6-8b78-4da7-8528-3cd568d75b16.png)
+![Captura de pantalla (99) - copia](https://user-images.githubusercontent.com/111895405/221334141-c4caf1e5-0cc2-400f-9d9c-eb2f0682cf26.png)
 
 <p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
 
-![Captura de pantalla (96) - copia](https://user-images.githubusercontent.com/111895405/221333798-a6537119-fc22-4c3d-ac1b-b8b28210b0aa.png)
+![Captura de pantalla (100)](https://user-images.githubusercontent.com/111895405/221334185-cde283e6-8b78-4da7-8528-3cd568d75b16.png)
 
 <p>Por ultimo, solo mandamos ejecutar y listo.</p>
 
