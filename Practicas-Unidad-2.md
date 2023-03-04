@@ -1,9 +1,11 @@
 # Practica 1 Unidad 2
+
 <p>Para esta practica se tuvo que hacer un medio sumador en Minecraft. A continuación esta un link que dirige a un video donde se explica el funcionamiento del circuito.</p>
 
 [Medio Sumador en Minecraft](https://youtu.be/ryA1UorTevM)
 
 # Practica 2 Unidad 2
+
 ## RESUMEN
 <p>En esta práctica se vio la manera de instalar la paquetería de ensamblador para ser usada en el sistema operativo Linux. Para probar que sí funcionó creamos un hola mundo en el lenguaje ensamblador.</p>
 
@@ -17,7 +19,6 @@
 <p>Como primer paso debemos de instalar la paquetería. Para ello entramos como usuario root con sudo su. Ya que eso esté listo escribimos <code>apt install nasm</code>. NASM es un ensamblador de plataformas, es decir un programa que convierte el código fuente en lenguaje ensamblador en código objeto.</p>
 
 ![1](https://user-images.githubusercontent.com/111895405/218649849-77aaa79e-425d-40ed-80b1-df3d001749c9.png)
-
 
 <p>El segundo paso es crear un archivo asm con el siguiente código, en mi caso lo genere en la ruta que aparece en la imagen. No es necesario escribir del ; hacia adelante ya que estos son comentarios.</p>
 
@@ -52,7 +53,6 @@
 
 ![6](https://user-images.githubusercontent.com/111895405/218650084-16cf73a6-641e-4ba9-a8c5-3bd19d3a22de.png)
 
-
 ## ANALISIS
 <p>La practica fue bastante simple y muy fácil de realizar. Algunas trabas que su puedan llegar a presentar podrían estar relacionadas con algunos comandos en Linux, por suerte existen varios sitios en internet que explican más a detalle que es y cómo se utilizan cada uno de estos.</p>
 
@@ -69,6 +69,7 @@
 [Drive PDF Practica 2 Unidad 2](https://drive.google.com/file/d/1CySncZO2uksX_Bte293lI1EIGMQqLd_h/view?usp=sharing)
 
 # Practica 3 Unidad 2
+
 ## RESUMEN
 <p>En esta práctica se vio la manera de ensamblar un código que sumara 2 números en ensamblador.</p>
 
@@ -115,6 +116,7 @@
 <p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
 
 # Practica 4 Unidad 2
+
 ## RESUMEN
 <p>En esta práctica se vio la manera de ensamblar un código que restara 2 números en ensamblador.</p>
 
@@ -161,6 +163,7 @@
 <p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
 
 # Practica 5 Unidad 2
+
 ## RESUMEN
 <p>En esta práctica se vio la manera de ensamblar un código que multiplique 2 números en ensamblador.</p>
 
@@ -207,6 +210,7 @@
 <p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
 
 # Practica 6 Unidad 2
+
 ## RESUMEN
 <p>En esta práctica se vio la manera de ensamblar un código que divida 2 números en ensamblador.</p>
 
@@ -247,6 +251,194 @@
 
 ## CONCLUSIONES
 <p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden hacer divisiones en ensamblador.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 7 Unidad 2
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que desplace a la izquierda en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que desplace bits a la izquierda.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![1](https://user-images.githubusercontent.com/111895405/222868178-db92f5cb-9b04-48e9-83b3-7fb0184053af.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![2](https://user-images.githubusercontent.com/111895405/222868205-fe0dc471-3d3f-48e2-9c53-b3b6a4c0728c.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![3](https://user-images.githubusercontent.com/111895405/222868225-7e84848c-4247-4b90-a0ec-5b553df67bcc.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![4](https://user-images.githubusercontent.com/111895405/222868233-df61ca71-4558-482e-9b4c-daf908390013.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222868246-e791f089-236a-4b30-914b-d8a1eee6c745.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos multiplicar en ensamblador. En este desplazaron los bits a la izquierda de manera correcta.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222868298-5b56e27b-1c98-49e9-850a-eb575fca9f2c.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden desplazar los bits a la izquierda en ensamblador.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 8 Unidad 2
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que desplace a la derecha en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que desplace bits a la derecha.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![1](https://user-images.githubusercontent.com/111895405/222868659-73e6ac65-fc00-46f8-9998-1680e0e75d2e.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![2](https://user-images.githubusercontent.com/111895405/222868665-2428ef71-a2fa-4f16-97fa-7b49a4235a00.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![3](https://user-images.githubusercontent.com/111895405/222868680-dddb34ee-0744-4c99-bf97-a45a5834b996.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![4](https://user-images.githubusercontent.com/111895405/222868688-f9901959-92ef-4d63-bba6-481d07acdaaa.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222868711-c8830024-664f-43d4-8195-dc31588339c1.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos multiplicar en ensamblador. En este desplazaron los bits a la derecha de manera correcta.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222868733-e88d2786-5794-46fd-a54d-1ca78092ba65.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden desplazar los bits a la derecha en ensamblador.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 9 Unidad 2
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que rote a la izquierda en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que rote bits a la izquierda.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![1](https://user-images.githubusercontent.com/111895405/222868860-7abf46fa-3b8a-4245-b935-684dc07abd95.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![2](https://user-images.githubusercontent.com/111895405/222868871-84bd4064-04a3-49b7-ae29-9aa4edad4827.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![3](https://user-images.githubusercontent.com/111895405/222868899-42f20629-433f-4905-a7cc-3b21cc7f64d2.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![4](https://user-images.githubusercontent.com/111895405/222868927-17b05232-3fc4-4777-88d2-58849142dac6.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222868935-1f1c3c6a-8ae9-49c8-98cc-54f92da05f27.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos multiplicar en ensamblador. En este rotaron los bits a la izquierda de manera correcta.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222868935-1f1c3c6a-8ae9-49c8-98cc-54f92da05f27.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden rotar los bits a la izquierda en ensamblador.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 10 Unidad 2
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que rote a la derecha en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que rote bits a la derecha.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![1](https://user-images.githubusercontent.com/111895405/222869071-e1d697d6-b834-4c18-9d7c-f15f3e464b44.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![2](https://user-images.githubusercontent.com/111895405/222869082-368219d8-4ac3-44cf-a756-b28234f3eea2.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![3](https://user-images.githubusercontent.com/111895405/222869092-8f9e396d-8bff-4eec-85f8-d70827ed4a2d.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![4](https://user-images.githubusercontent.com/111895405/222869101-02e6a9f3-b4f9-4055-a5a9-d55626f5cc47.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222869107-7860926e-15af-43a7-bf4d-8d1214edaf0f.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos multiplicar en ensamblador. En este rotaron los bits a la derecha de manera correcta.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/222869107-7860926e-15af-43a7-bf4d-8d1214edaf0f.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo es que se pueden rotar los bits a la derecha en ensamblador.</p>
 
 ## REFERENCIAS
 <p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
