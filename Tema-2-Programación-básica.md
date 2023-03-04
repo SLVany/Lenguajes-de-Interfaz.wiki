@@ -68,3 +68,28 @@
 <p>Las instrucciones de salto incondicional, por otro lado, simplemente saltan a una etiqueta específica en el programa sin realizar ninguna comprobación. La instrucción "jmp" se utiliza para saltar a una etiqueta específica en el programa, sin importar el estado de las banderas del procesador. La instrucción "call" se utiliza para saltar a una subrutina, guardando la dirección de retorno en la pila, mientras que la instrucción "ret" se utiliza para volver de una subrutina, obteniendo la dirección de retorno de la pila.</p>
 
 <p>Es importante tener en cuenta que los saltos en ensamblador pueden tener un impacto significativo en el rendimiento del programa. Los saltos incondicionales, en particular, pueden causar problemas de rendimiento y dificultar la lectura y mantenimiento del código. Es por eso que se recomienda evitar los saltos incondicionales siempre que sea posible y utilizar una estructura de control más natural y fácil de seguir.</p>
+
+# 2.6 Ciclos condicionales
+<p>Es posible anidar tantos ciclos como sean necesarios. Esto es muy semejante a lo que ocurra cuando definamos una instrucción que usaba otra instrucción definida antes.</p>
+
+<p>Un ciclo, conocido también como iteración, es la repetición de un proceso un cierto número de veces hasta que alguna condición se cumpla. En estos ciclos se utilizan los brincos "condicionales" basados en el estado de las banderas.</p>
+
+<p><b>LOOP:</b> Tiene un tamaño de 8 bits y abarca de 00 hasta FF y tiene signo.</p>
+
+<p>Ejecutar un BUCLE consiste en repetir “n” veces una serie de instrucciones de una sección del programa.</p>
+
+<p>Esta instrucción, en el momento que se ejecuta, realiza lo siguientes: </p>
+<ul>
+<li>1.- Decrementa a cx en un uno. (CX=CX-1)</li>
+<li>2.- Revisa el valor de cx y si es diferente a 0 realiza el salto correspondiente de acuerdo al valor del desplazamiento, si cx es igual a 0 continua con la siguiente instrucción debajo de ella.</li>
+</ul>
+
+![Captura de pantalla 2023-03-03 201503](https://user-images.githubusercontent.com/111895405/222870901-9372322d-f826-4e5b-9e2a-a1374b420c9d.png)
+
+# 2.7 Incremento y decremento
+
+# 2.8 Captura de cadenas con formato
+
+# 2.9 Instrucciones aritméticas
+
+# 2.10 Manipulación de pila
