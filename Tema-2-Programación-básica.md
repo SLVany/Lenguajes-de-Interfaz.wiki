@@ -87,6 +87,16 @@
 ![Captura de pantalla 2023-03-03 201503](https://user-images.githubusercontent.com/111895405/222870901-9372322d-f826-4e5b-9e2a-a1374b420c9d.png)
 
 # 2.7 Incremento y decremento
+<p>El incremento y decremento son dos técnicas utilizadas en el diseño de interfaces de usuario para aumentar o disminuir la cantidad de información que se presenta al usuario en un momento determinado. Estas técnicas se utilizan comúnmente en interfaces que contienen listas, tablas o gráficos que contienen grandes cantidades de datos.</p>
+
+<p>El incremento se puede lograr de varias maneras, incluyendo la adición de nuevos elementos a una lista, la expansión de una tabla para mostrar más columnas o la adición de más detalles a una vista de gráfico. El objetivo es proporcionar al usuario más información para que puedan tomar decisiones más informadas. </p>
+
+<p>El decremento se puede lograr eliminando elementos de una lista, ocultando columnas en una tabla o reduciendo la cantidad de detalles en una vista de gráfico. El objetivo es simplificar la información que se presenta al usuario para que puedan centrarse en los detalles más relevantes.</p>
+
+<p>En ensamblador existen dos instrucciones que cumplen con el propósito de aumentar o reducir el valor contenido dentro de un registro.</p>
+
+<p><b>INC:</b> Incrementa en uno el valor contenido dentro del registro que se le dé como parámetro.</p>
+
 
 # 2.8 Captura de cadenas con formato
 
