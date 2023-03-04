@@ -131,7 +131,9 @@
 
 # 2.9 Instrucciones aritméticas
 
-<p>las instrucciones aritméticas con formato son una técnica importante en el diseño de interfaces de usuario para presentar información numérica de una manera clara y fácil de entender. Esto se logra mediante el uso de separadores de miles y decimales, gráficos y colores, mensajes de ayuda y guías para el usuario. Al asegurarse de que la información numérica se presente de una manera clara y precisa, se puede mejorar la usabilidad y la eficacia de la aplicación.</p>
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf4JGJHyePOKzq0UwJ75ttEVf9-7NkPCY8gA&usqp=CAU)
+
+<p>Las instrucciones aritméticas con formato son una técnica importante en el diseño de interfaces de usuario para presentar información numérica de una manera clara y fácil de entender. Esto se logra mediante el uso de separadores de miles y decimales, gráficos y colores, mensajes de ayuda y guías para el usuario. Al asegurarse de que la información numérica se presente de una manera clara y precisa, se puede mejorar la usabilidad y la eficacia de la aplicación.</p>
 
 <p><b>Suma ADD:</b> Suma los operandos que se le dan y guarda el resultado en el primer operando</p>
 
@@ -141,7 +143,14 @@
 
 <p><b>Division DIV:</b> Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en AL o AX y el resto en AH o DX según el operando sea byte o palabra respectivamente.</p>
 
-<p><b></b></p>
-
-
 # 2.10 Manipulación de pila
+<p>La manipulación de pila es una técnica importante en el diseño de interfaces de usuario para organizar y acceder fácilmente a la información más reciente o relevante. Esto se logra mediante el uso de una pila, que permite a los usuarios deshacer y rehacer acciones en orden inverso o navegar por el historial de navegación en un navegador web. Al asegurarse de que la manipulación de pila sea fácil de entender y no sea demasiado restrictiva, se puede mejorar la usabilidad y la eficacia de la aplicación.</p>
+
+<p>La pila es un grupo de localidades de memoria que se reservan para contar con un espacio de almacenamiento temporal cuando el programa se está ejecutando. La pila es una estructura de datos del tipo LIFO (Last In First Out). Para usar las pilas hay 2 instrucciones: </p>
+
+<p><b>Push:</b> Esta instrucción permite almacenar el contenido del operando dentro de la última posición de la pila.</p>
+
+<p><b>Pop:</b> Esta instrucción toma el último dato almacenado en la pila y lo carga al operando.</p>
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl5PWGX5sexpZFvcyYiBEtbZASikaqUZfrCbbN0i0FpE0odAXZJqT1M-uPb8bXFzbEqJ8&usqp=CAU)
+
