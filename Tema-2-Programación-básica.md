@@ -97,9 +97,51 @@
 
 <p><b>INC:</b> Incrementa en uno el valor contenido dentro del registro que se le dé como parámetro.</p>
 
+<p><b>INC al:</b> Aumenta en 1 el valor del registro al.</p>
+
+<p><b>DEC:</b> Reduce en uno el valor contenido dentro del registro que se le dé como parámetro.</p>
+
+<p><b>DEC al:</b> Reduce en 1 el valor del registro al.</p>
 
 # 2.8 Captura de cadenas con formato
 
+<p>La captura de cadenas con formato es una técnica útil en el diseño de interfaces de usuario para asegurarse de que la información ingresada sea coherente y precisa. Esto se logra mediante el uso de expresiones regulares, máscaras de entrada y otras herramientas que permiten al usuario ingresar información en un formato específico. Sin embargo, es importante equilibrar la necesidad de coherencia y precisión con la facilidad de uso y la accesibilidad para el usuario.</p>
+
+<p>El capturar cadenas con formato permite el movimiento, comparación o búsqueda rápida entre bloques de datos, las instrucciones son las siguientes:</p>
+
+<p><b>MOVC:</b> Transfiere un carácter de una cadena.</p>
+
+<p><b>MOVW:</b> Transfiere una palabra de una cadena.</p>
+
+<p><b>CMPC:</b> Compara un carácter de una cadena.</p>
+
+<p><b>CMPW</b> Compara una palabra de una cadena.</p>
+
+<p><b>SCAC:</b> Busca un carácter de una cadena.</p>
+
+<p><b>SCAW:</b> Busca una palabra de una cadena.</p>
+
+<p><b>LODC:</b> Carga un carácter de una cadena.</p>
+
+<p><b>LODW:</b> Carga una palabra de una cadena.</p>
+
+<p><b>STOC:</b> Guarda un carácter de una cadena.</p>
+
+<p><b>STOW:</b> Guarda una palabra de una cadena.</p>
+
 # 2.9 Instrucciones aritméticas
+
+<p>las instrucciones aritméticas con formato son una técnica importante en el diseño de interfaces de usuario para presentar información numérica de una manera clara y fácil de entender. Esto se logra mediante el uso de separadores de miles y decimales, gráficos y colores, mensajes de ayuda y guías para el usuario. Al asegurarse de que la información numérica se presente de una manera clara y precisa, se puede mejorar la usabilidad y la eficacia de la aplicación.</p>
+
+<p><b>Suma ADD:</b> Suma los operandos que se le dan y guarda el resultado en el primer operando</p>
+
+<p><b>Resta SUB:</b> Resta el primer operando al segundo y almacena el resultado en el primero.</p>
+
+<p><b>Multiplicacion MUL:</b> Multiplica el valor de un registro acumulador(AX por ejemplo) por otro (DX por ejemplo).</p>
+
+<p><b>Division DIV:</b> Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en AL o AX y el resto en AH o DX según el operando sea byte o palabra respectivamente.</p>
+
+<p><b></b></p>
+
 
 # 2.10 Manipulación de pila
