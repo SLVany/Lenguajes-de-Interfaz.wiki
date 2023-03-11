@@ -443,3 +443,51 @@
 ## REFERENCIAS
 <p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
 <p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 11 Unidad 2
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que devuelva lo escrito en la consola con ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que devuelva lo escrito en la consola.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![1](https://user-images.githubusercontent.com/111895405/224462219-adca7053-cc97-4630-912b-05e5fe6d2870.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![2](https://user-images.githubusercontent.com/111895405/224462224-22319f16-61a0-4c22-a799-5cb9bcc9ec5f.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![3](https://user-images.githubusercontent.com/111895405/224462228-edd14efd-dbf1-42e7-82e1-c88245d198ba.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![4](https://user-images.githubusercontent.com/111895405/224462233-be5f6411-a938-416d-a3bd-df677511da82.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/224462235-0867585e-4808-4b82-bdf3-119d79f83e59.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos retornar valores escritos en la terminal con ensamblador. Nosotros ingresamos 4 y esto mismo nos devolvió.</p>
+
+![5](https://user-images.githubusercontent.com/111895405/224462244-73a1bfd0-d302-4971-9a65-2d88f3b5688e.png)
+
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo podemos ver lo que pone el usuario en la consola con ensamblador.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
