@@ -491,3 +491,103 @@
 ## REFERENCIAS
 <p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
 <p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 12 Unidad 2
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que permita ver como funcionan los saltos y etiquetas en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que realice saltos.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![Captura de pantalla 2023-03-18 001929](https://user-images.githubusercontent.com/111895405/226088697-314de63d-facc-4b59-9416-5fc694c3509d.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![Captura de pantalla 2023-03-18 002005](https://user-images.githubusercontent.com/111895405/226088732-59fb20ff-c47f-495b-8881-df2a05c1f870.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![Captura de pantalla 2023-03-18 002050](https://user-images.githubusercontent.com/111895405/226089150-8e07ffa4-796b-4a26-87df-b1ff7b4257c1.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![Captura de pantalla 2023-03-18 002057](https://user-images.githubusercontent.com/111895405/226088949-58be2ad9-2be8-4ae4-8dca-2be597cbb760.png)
+
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![Captura de pantalla 2023-03-18 002329](https://user-images.githubusercontent.com/111895405/226089216-1ae1073e-f123-4729-9ec9-2a436015f2c6.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos hacer saltos en ensamblador. En el ejemplo obtuvimos lo siguiente y en si no se ve el salto en si.</p>
+
+![Captura de pantalla 2023-03-18 002329](https://user-images.githubusercontent.com/111895405/226089216-1ae1073e-f123-4729-9ec9-2a436015f2c6.png)
+
+<p>La cosa cambia cuando a el comando de jmp le asignamos la etiqueta 2. Con esto podemos ver que si se salta la primera etiqueta y sale de la ejecución.</p>
+
+![Captura de pantalla 2023-03-18 002633](https://user-images.githubusercontent.com/111895405/226089325-9bebb0cb-63fb-4e1c-9ba7-f8d3aa2aaf8a.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo podemos jugar con los saltos y etiquetas en ensamblador para empezar a usar estos conocimientos y poder hacer comparaciones.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 13 Unidad 2
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que use saltos con comparaciones en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que haga saltos usando comparaciones.</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta práctica tendremos nuestro primer contacto con el lenguaje ensamblador y veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![Captura de pantalla 2023-03-18 003316](https://user-images.githubusercontent.com/111895405/226089682-78ecd917-c7d4-43f1-8dfe-e009faa97d27.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![Captura de pantalla 2023-03-18 003719](https://user-images.githubusercontent.com/111895405/226089703-556fde40-e9ab-405a-af9a-0bd304bee7cf.png)
+
+<p>Lo siguiente es escribir el siguiente comando.</p>
+
+![Captura de pantalla 2023-03-18 003723](https://user-images.githubusercontent.com/111895405/226089711-5075cfeb-edb2-46c2-9a64-1ac242b211dc.png)
+
+<p>Ahora ya solo escribimos la siguiente linea en la terminal.</p>
+
+![Captura de pantalla 2023-03-18 003726](https://user-images.githubusercontent.com/111895405/226089716-bca2ff2d-56c5-4fd0-9f14-db3b8bb55bb9.png)
+
+<p>Por ultimo, solo mandamos ejecutar y listo.</p>
+
+![Captura de pantalla 2023-03-18 003731](https://user-images.githubusercontent.com/111895405/226089722-4ec778be-892d-493e-9a45-0f42738f33bb.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos hacer comparaciones a nuestras convenencias. Aqui nuestro divisor era un cero y no iba a poder dividir nuestro numero, por ello se compara 
+y se hizo un salto hasta nuestro mensaje.</p>
+
+![Captura de pantalla 2023-03-18 003731](https://user-images.githubusercontent.com/111895405/226089780-e8cf2665-eade-4800-a8a3-fa896aad4f45.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo podemos ver lo que es hacer comparaciones para ver darle soluciones diferentes a los casos diferentes que se pueden presentar en alguna situacion.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
