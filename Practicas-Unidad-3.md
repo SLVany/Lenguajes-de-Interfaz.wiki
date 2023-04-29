@@ -211,3 +211,85 @@
 ## REFERENCIAS
 <p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
 <p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 6 UNIDAD 3
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que use un procedimiento hecho por nosotros en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que use un procedimiento hecho por nosotros .</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![Captura de pantalla 2023-04-28 194103](https://user-images.githubusercontent.com/111895405/235277763-dd7909ac-3b3c-4860-a4f0-1c469273a32a.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![Captura de pantalla 2023-04-28 194121](https://user-images.githubusercontent.com/111895405/235277771-55838798-7e2f-461b-8fd8-2fba7b28b29a.png)
+
+<p>Lo siguiente es escribir los siguientes comandos para poder hacer el ensamblado.</p>
+
+![Captura de pantalla 2023-04-28 194137](https://user-images.githubusercontent.com/111895405/235277782-645a4636-27f4-458e-9987-a94fc857d5ce.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos hacer un procedimiento y también usarlo. Hicimos un procedimiento que sirve para imprimir nuestro mensaje 1.</p>
+
+![Captura de pantalla 2023-04-28 194140](https://user-images.githubusercontent.com/111895405/235277843-da92f8a4-f3bf-4506-b7cf-c9541e8609dc.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado. Cabe aclarar que a este nivel, las cosas ya necesitan un poco mas de comprensión y lógica.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico aun. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo podemos simplificar nuestro código con procedimientos.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
+
+# Practica 7 UNIDAD 3
+
+## RESUMEN
+<p>En esta práctica se vio la manera de ensamblar un código que use una macro hecha por nosotros en ensamblador.</p>
+
+## OBJETIVO
+<p>Ensamblar un código que use una macro hecha por nosotros .</p>
+
+## INTRODUCCIÓN
+<p>El lenguaje ensamblador es un tipo de lenguaje de programación de bajo nivel que se utiliza para escribir programas que se ejecutan directamente en la unidad central de procesamiento (CPU) de una computadora. Aunque el lenguaje ensamblador es más difícil de aprender que otros lenguajes de programación de nivel más alto es una herramienta poderosa para los programadores que necesitan un control preciso del hardware de la computadora. En esta veremos su importancia en la programación de sistemas.</p>
+
+## METODOLOGIA
+<p>Como primer paso debemos de escribir el siguiente código en un archivo .asm</p>
+
+![Captura de pantalla 2023-04-28 194613](https://user-images.githubusercontent.com/111895405/235277957-a2983e84-df75-4caa-ac19-056e5e70e780.png)
+
+<p>El segundo paso es cambiar a la ruta de donde este nuestro archivo .asm</p>
+
+![Captura de pantalla 2023-04-28 194618](https://user-images.githubusercontent.com/111895405/235277961-8dcbe84a-fcb3-48d5-9ade-0aea738340af.png)
+
+<p>Lo siguiente es escribir los siguientes comandos para poder hacer el ensamblado.</p>
+
+![Captura de pantalla 2023-04-28 194622](https://user-images.githubusercontent.com/111895405/235277967-76b49ec9-5d85-4880-a8c1-5ff1f952c2a4.png)
+
+## RESULTADOS
+<p>Al realizar todos los pasos anteriores como fueron especificados podemos llegar a un resultado exitoso donde pudimos ver que podemos hacer una macro y también usarla. La macro sirve para imprimir nuestro mensaje 1.</p>
+
+![Captura de pantalla 2023-04-28 194626](https://user-images.githubusercontent.com/111895405/235277972-0808a897-4dee-4b99-ba52-9e0976b1cace.png)
+
+<p>Si quisieramos cambiar nuestro mensaje, solo seria cuestion de cambiar los parametros que le enviaremos a nuestra macro. De esta manera cuando mandemos llamar la macro nos cambia el mensaje.</p>
+
+![Captura de pantalla 2023-04-28 194630](https://user-images.githubusercontent.com/111895405/235278067-7e63fa05-15f5-45a2-9cf5-c364e66a9439.png)
+
+## ANALISIS
+<p>La practica fue bastante simple y muy fácil de realizar. Si todo nuestro código esta bien escrito, no deberíamos de presentar errores a la hora del ensamblado. Cabe aclarar que a este nivel, las cosas ya necesitan un poco mas de comprensión y lógica.</p>
+
+## CONCLUSIONES
+<p>Para dar por terminado esta práctica, puedo decir que el lenguaje de ensamblador es demasiado rustico aun. Para poder trabajar con este lenguaje se necesita estar constantemente practicando para poder llegar a escribir con este lenguaje de manera más fluida. Con este poco de código que hicimos puedo ver cómo podemos simplificar nuestro código con macros.</p>
+
+## REFERENCIAS
+<p>Assembly - Registers. (s. f.). https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm</p>
+<p>nasmtutorial. (s. f.). https://cs.lmu.edu/%7Eray/notes/nasmtutorial/</p>
